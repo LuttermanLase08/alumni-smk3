@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Alumni XII TKJ</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <div class="logo-icon">⚡</div>
+                <span class="brand-text">XII TKJ</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Gallery Foto</h1>
+            <p class="page-subtitle">Momen dan Kegiatan Bersama Kelas XII TKJ</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="class">Kelas</button>
+                <button class="filter-btn" data-filter="practice">Praktikum</button>
+                <button class="filter-btn" data-filter="event">Acara</button>
+                <button class="filter-btn" data-filter="achievement">Prestasi</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <!-- Foto Wali Kelas & Pengasuh Kejuruan -->
+            <div class="gallery-category">
+                <h2 class="category-title">Pembimbing Kami</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="class">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">👨‍🏫</span>
+                                <p class="image-label">Wali Kelas XII TKJ</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Wali Kelas</h3>
+                            <p>Bersama wali kelas pembimbing kami</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="class">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">👨‍💼</span>
+                                <p class="image-label">Ketua Kompetensi TKJ</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Pengasuh Kejuruan</h3>
+                            <p>Ketua Program Keahlian TKJ</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="class">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">👥</span>
+                                <p class="image-label">Guru Pengampu TKJ</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Tim Pengajar</h3>
+                            <p>Guru-guru produktif TKJ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Foto Kegiatan Kelas -->
+            <div class="gallery-category">
+                <h2 class="category-title">Kegiatan Kelas</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="class">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">📚</span>
+                                <p class="image-label">Pembelajaran Teori</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Kegiatan Belajar</h3>
+                            <p>Pembelajaran teori di kelas</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="class">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">🎓</span>
+                                <p class="image-label">Foto Bersama Kelas</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Foto Kelas</h3>
+                            <p>Seluruh siswa XII TKJ</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="class">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">💻</span>
+                                <p class="image-label">Diskusi Kelompok</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Kerja Kelompok</h3>
+                            <p>Diskusi project TKJ</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="class">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">📖</span>
+                                <p class="image-label">Presentasi Kelas</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Presentasi</h3>
+                            <p>Presentasi materi TKJ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Foto Praktikum -->
+            <div class="gallery-category">
+                <h2 class="category-title">Praktikum & Lab</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="practice">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">🖥️</span>
+                                <p class="image-label">Lab Komputer</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Praktikum Jaringan</h3>
+                            <p>Konfigurasi router dan switch</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="practice">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">🔧</span>
+                                <p class="image-label">Perakitan Komputer</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Hardware Practice</h3>
+                            <p>Praktikum perakitan PC</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="practice">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">🌐</span>
+                                <p class="image-label">Konfigurasi Server</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Server Setup</h3>
+                            <p>Instalasi dan konfigurasi server</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="practice">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">📡</span>
+                                <p class="image-label">Crimping Kabel</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Network Cabling</h3>
+                            <p>Praktik crimping kabel UTP</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="practice">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">💾</span>
+                                <p class="image-label">Troubleshooting</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Problem Solving</h3>
+                            <p>Troubleshooting hardware & network</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="practice">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">⚙️</span>
+                                <p class="image-label">Instalasi OS</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>OS Installation</h3>
+                            <p>Install dan konfigurasi sistem operasi</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Foto Acara & Event -->
+            <div class="gallery-category">
+                <h2 class="category-title">Acara & Event</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="event">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">🎉</span>
+                                <p class="image-label">Wisuda</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Kelulusan</h3>
+                            <p>Upacara kelulusan XII TKJ</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="event">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">🏢</span>
+                                <p class="image-label">Kunjungan Industri</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Industrial Visit</h3>
+                            <p>Kunjungan ke perusahaan IT</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="event">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">🎭</span>
+                                <p class="image-label">Pentas Seni</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Pensi TKJ</h3>
+                            <p>Pentas seni kelas XII TKJ</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="event">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">🏃</span>
+                                <p class="image-label">Olahraga Bersama</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Sports Day</h3>
+                            <p>Kegiatan olahraga kelas</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="event">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">🍕</span>
+                                <p class="image-label">Gathering Kelas</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Class Gathering</h3>
+                            <p>Acara kumpul bersama</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="event">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">🎂</span>
+                                <p class="image-label">HUT Kelas</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Anniversary</h3>
+                            <p>Perayaan hari jadi kelas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Foto Prestasi -->
+            <div class="gallery-category">
+                <h2 class="category-title">Prestasi & Kompetisi</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="achievement">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">🏆</span>
+                                <p class="image-label">Juara LKS</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>LKS IT Network</h3>
+                            <p>Juara lomba kompetensi siswa</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="achievement">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">🥇</span>
+                                <p class="image-label">Kompetisi Jaringan</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Network Competition</h3>
+                            <p>Kompetisi konfigurasi jaringan</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="achievement">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">🎖️</span>
+                                <p class="image-label">Sertifikasi</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Certification</h3>
+                            <p>Penerimaan sertifikat kompetensi</p>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="achievement">
+                        <div class="gallery-image">
+                            <div class="image-placeholder">
+                                <span class="image-icon">🌟</span>
+                                <p class="image-label">Best Project</p>
+                            </div>
+                        </div>
+                        <div class="gallery-overlay">
+                            <h3>Project Excellence</h3>
+                            <p>Proyek terbaik TKJ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Alumni XII TKJ</h3>
+                    <p>SMK Negeri 3 Gunungsitoli</p>
+                    <p>Jurusan Teknik Komputer dan Jaringan</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Social Media</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">FB</a>
+                        <a href="#" class="social-icon">IG</a>
+                        <a href="#" class="social-icon">YT</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alumni XII TKJ SMK Negeri 3 Gunungsitoli. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

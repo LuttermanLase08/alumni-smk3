@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Alumni XII TKJ</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <div class="logo-icon">⚡</div>
+                <span class="brand-text">XII TKJ</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Hubungi Kami</h1>
+            <p class="page-subtitle">Tetap terhubung dengan Alumni XII TKJ</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2 class="contact-info-title">Informasi Kontak</h2>
+                    <p class="contact-description">
+                        Jangan ragu untuk menghubungi kami. Kami selalu terbuka untuk diskusi, 
+                        kolaborasi, atau sekadar berbagi cerita tentang pengalaman di dunia IT.
+                    </p>
+
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div class="info-content">
+                                <h3>Alamat</h3>
+                                <p>SMK Negeri 3 Gunungsitoli<br>
+                                Jl. Pendidikan No. 123<br>
+                                Gunungsitoli, Nias, Sumatera Utara</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">📧</div>
+                            <div class="info-content">
+                                <h3>Email</h3>
+                                <p>alumni.tkj@smkn3gunungsitoli.sch.id<br>
+                                info.tkj@smkn3gunungsitoli.sch.id</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">📱</div>
+                            <div class="info-content">
+                                <h3>Telepon</h3>
+                                <p>+62 812-3456-7890<br>
+                                +62 821-9876-5432</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">🕒</div>
+                            <div class="info-content">
+                                <h3>Jam Operasional</h3>
+                                <p>Senin - Jumat: 08:00 - 16:00 WIB<br>
+                                Sabtu: 08:00 - 12:00 WIB</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="contact-social">
+                        <h3>Ikuti Kami</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <span class="social-icon-large">📘</span>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <span class="social-icon-large">📷</span>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <span class="social-icon-large">📹</span>
+                                <span>YouTube</span>
+                            </a>
+                            <a href="#" class="social-link">
+                                <span class="social-icon-large">💼</span>
+                                <span>LinkedIn</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2 class="form-title">Kirim Pesan</h2>
+                    <div class="form-container" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Nomor Telepon</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+62 812-3456-7890">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subjek</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Pilih Subjek</option>
+                                <option value="alumni">Informasi Alumni</option>
+                                <option value="collaboration">Kolaborasi</option>
+                                <option value="reunion">Reuni</option>
+                                <option value="job">Lowongan Kerja</option>
+                                <option value="other">Lainnya</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Pesan</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn" onclick="submitForm(event)">
+                            <span class="btn-text">Kirim Pesan</span>
+                            <span class="btn-icon">📨</span>
+                        </button>
+
+                        <div class="form-message" id="formMessage"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section (Optional) -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title">Lokasi Kami</h2>
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <div class="map-icon">🗺️</div>
+                    <p>SMK Negeri 3 Gunungsitoli</p>
+                    <p class="map-address">Jl. Pendidikan No. 123, Gunungsitoli, Nias</p>
+                    <a href="https://maps.google.com" target="_blank" class="map-link">Buka di Google Maps</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Contact Cards -->
+    <section class="quick-contact">
+        <div class="container">
+            <h2 class="section-title">Kontak Cepat</h2>
+            <div class="quick-contact-grid">
+                <div class="quick-card">
+                    <div class="quick-icon">👨‍🏫</div>
+                    <h3>Wali Kelas</h3>
+                    <p>Hubungi wali kelas untuk informasi akademik</p>
+                    <a href="mailto:walikelas@smkn3gunungsitoli.sch.id" class="quick-btn">Email Wali Kelas</a>
+                </div>
+
+                <div class="quick-card">
+                    <div class="quick-icon">👨‍💼</div>
+                    <h3>Ketua TKJ</h3>
+                    <p>Konsultasi tentang program kejuruan</p>
+                    <a href="mailto:ketuatkj@smkn3gunungsitoli.sch.id" class="quick-btn">Email Ketua TKJ</a>
+                </div>
+
+                <div class="quick-card">
+                    <div class="quick-icon">👥</div>
+                    <h3>Grup Alumni</h3>
+                    <p>Bergabung dengan grup WhatsApp alumni</p>
+                    <a href="#" class="quick-btn">Join WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Alumni XII TKJ</h3>
+                    <p>SMK Negeri 3 Gunungsitoli</p>
+                    <p>Jurusan Teknik Komputer dan Jaringan</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Social Media</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">FB</a>
+                        <a href="#" class="social-icon">IG</a>
+                        <a href="#" class="social-icon">YT</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alumni XII TKJ SMK Negeri 3 Gunungsitoli. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
